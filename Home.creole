@@ -1,12 +1,10 @@
 = Overview =
 
 == Data flows ==
-!Docs/DataFlows.svg!
-
-== Clocks and reset ==
+{{https://www.dropbox.com/s/rqcp6hs9zkswwav/DataFlows.png?raw=1|Data flows}}
 
 == Structure of address space ==
-!Docs/AddressSpace.svg!
+{{https://www.dropbox.com/s/6eye3a63wno3awv/AddressSpace.png?raw=1|Address space}}
 
 = Description of control registers =
 
